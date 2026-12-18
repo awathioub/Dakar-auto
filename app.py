@@ -30,13 +30,13 @@ SOURCES = {
         "table": "Dakar_auto",
         "cols": COLS_DAKAR,
         "url": "https://dakar-auto.com/senegal/voitures-4?&page={page}",
-        "raw": DATA / "dakar_auto_WebScraper.csv",
+        "raw": BASE / "data" / "dakar_auto_WebScraper.csv",
     },
     "Gaaraas": {
         "table": "Gaaraas_Dakar",
         "cols": COLS_GAARAAS,
         "url": "https://www.gaaraas.com/fr/users/dakar-auto?page={page}",
-        "raw": DATA / "gaaraas_WebScraper.csv",
+        "raw": BASE / "data" / "gaaraas_WebScraper.csv",
     },
 }
 
